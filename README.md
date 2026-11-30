@@ -4,5 +4,3 @@
 - Margaret Beshuk
 - Haogeng Zhang
 - Diya Panchal
-
-## Project Overview
